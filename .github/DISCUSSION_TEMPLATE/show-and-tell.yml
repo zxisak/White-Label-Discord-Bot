@@ -1,0 +1,14 @@
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        **This is public.** Found a security problem? [Report a vulnerability privately](https://github.com/zxisak/White-Label-Discord-Bot/security/advisories) and keep the details out of public posts.
+
+        Leave out bot tokens, webhook URLs, server and member IDs, private messages, logs and guild.json.
+  - type: textarea
+    id: topic
+    attributes:
+      label: What did you build for your server?
+      description: Describe what changed and how someone else could try it with sample data.
+    validations:
+      required: true

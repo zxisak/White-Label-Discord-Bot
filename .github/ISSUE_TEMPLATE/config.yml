@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/zxisak/White-Label-Discord-Bot/security/advisories
+    about: Choose Report a vulnerability. Keep security details out of public issues, discussions and pull requests.
+  - name: Questions and ideas
+    url: https://github.com/zxisak/White-Label-Discord-Bot/discussions
+    about: Ask about White Label Bot or suggest a change.
