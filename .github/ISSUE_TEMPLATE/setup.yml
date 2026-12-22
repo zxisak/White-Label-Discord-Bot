@@ -18,7 +18,7 @@ body:
     id: stage
     attributes:
       label: Where did setup stop?
-      description: Name the step and describe the error in your own words.
+      description: Which step were you on? Tell us what you saw without pasting your logs.
       placeholder: For example, the bot comes online but slash commands never appear.
     validations:
       required: true
@@ -31,5 +31,5 @@ body:
     attributes:
       label: Before posting
       options:
-        - label: I’ve left out private information and security reports.
+        - label: This is safe to post publicly.
           required: true

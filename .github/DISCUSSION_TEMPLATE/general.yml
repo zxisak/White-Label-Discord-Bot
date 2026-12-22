@@ -8,7 +8,7 @@ body:
   - type: textarea
     id: topic
     attributes:
-      label: Which part of the bot would you like to talk about?
-      description: Give a little context and say what feedback would help.
+      label: How are you using the bot?
+      description: What’s working for your server? What’s getting in the way?
     validations:
       required: true

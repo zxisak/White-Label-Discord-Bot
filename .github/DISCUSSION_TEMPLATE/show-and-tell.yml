@@ -9,6 +9,6 @@ body:
     id: topic
     attributes:
       label: What did you build for your server?
-      description: Which command or event did you test, and what changed for the member or moderator?
+      description: Show how it works using made-up names and channels.
     validations:
       required: true

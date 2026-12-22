@@ -13,4 +13,4 @@ Keep tokens, webhook URLs, member details, logs and guild.json out of your post.
 
 <!-- If you changed permissions, try the action as a member and as a moderator on a test server. -->
 
-- [ ] I checked the diff, commit history and screenshots for private information.
+- [ ] I checked my changes, commits and screenshots for private information.

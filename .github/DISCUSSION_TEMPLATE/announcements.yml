@@ -8,7 +8,7 @@ body:
   - type: textarea
     id: topic
     attributes:
-      label: What changed?
-      description: Explain who this affects, what they should do and where to find the release.
+      label: What changed in the bot?
+      description: Which commands or settings changed? Tell server owners what to do before restarting.
     validations:
       required: true

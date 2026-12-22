@@ -8,7 +8,7 @@ body:
   - type: textarea
     id: topic
     attributes:
-      label: What would this help your community do?
-      description: Walk through a real task, like giving a new member a role. Where does it get awkward?
+      label: What would make your server easier to run?
+      description: Pick one task you do by hand. What should the bot do for you?
     validations:
       required: true

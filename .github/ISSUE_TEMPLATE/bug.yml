@@ -17,8 +17,8 @@ body:
   - type: textarea
     id: steps
     attributes:
-      label: What did you do?
-      description: Use an example with fictional users and channels.
+      label: How can we try it on a test server?
+      description: Which command or event triggered it? Use made-up names for members and channels.
     validations:
       required: true
   - type: textarea
@@ -32,5 +32,5 @@ body:
     attributes:
       label: Before posting
       options:
-        - label: I’ve left out private information and security reports.
+        - label: This is safe to post publicly.
           required: true

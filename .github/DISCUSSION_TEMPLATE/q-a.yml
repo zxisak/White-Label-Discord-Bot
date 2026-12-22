@@ -8,8 +8,8 @@ body:
   - type: textarea
     id: topic
     attributes:
-      label: Which command or feature are you setting up?
-      description: For example, which roles should be able to close a ticket? What happens now?
+      label: What are you trying to set up?
+      description: For example, who should be able to close a ticket, and who can close it now?
     validations:
       required: true
   - type: input
