@@ -2,9 +2,9 @@ body:
   - type: markdown
     attributes:
       value: |-
-        **This is public.** Found a security problem? [Report a vulnerability privately](https://github.com/zxisak/White-Label-Discord-Bot/security/advisories) and keep the details out of public posts.
+        **This is public.** [Report security problems privately](https://github.com/zxisak/White-Label-Discord-Bot/security/advisories/new).
 
-        Leave out bot tokens, webhook URLs, server and member IDs, private messages, logs and guild.json.
+        Keep tokens, webhook URLs, member details, logs and guild.json out of your post.
   - type: textarea
     id: topic
     attributes:

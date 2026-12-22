@@ -1,13 +1,16 @@
-**This pull request is public.** If this change fixes a security problem, stop here. [Report a vulnerability privately](https://github.com/zxisak/White-Label-Discord-Bot/security/advisories) and keep the fix private until it can be shared safely.
+<!--
+This pull request will be public. For a security fix, report it privately first.
+https://github.com/zxisak/White-Label-Discord-Bot/security/advisories/new
 
-Leave out bot tokens, webhook URLs, server and member IDs, private messages, logs and guild.json.
+Keep tokens, webhook URLs, member details, logs and guild.json out of your post.
+-->
 
 ## What changed and why?
 
-<!-- Include a related public issue if there is one. -->
+<!-- Link the issue if there is one. -->
 
 ## How did you test it?
 
-<!-- Describe the test server, permissions and commands you tried. Use made-up examples. -->
+<!-- If you changed permissions, try the action as a member and as a moderator on a test server. -->
 
-- [ ] I checked the files, commit history and screenshots for private information.
+- [ ] I checked the diff, commit history and screenshots for private information.

@@ -1,9 +1,7 @@
-# Report a security problem in White Label Bot
+# Found a security problem in White Label Bot?
 
-Use [GitHub’s private reporting form](https://github.com/zxisak/White-Label-Discord-Bot/security/advisories) and choose **Report a vulnerability**. Keep the details and any proposed fix out of public issues, discussions and pull requests.
+[Report it privately on GitHub](https://github.com/zxisak/White-Label-Discord-Bot/security/advisories/new). Use that form even if you’re unsure. Keep the details and any proposed fix out of public issues, discussions and pull requests.
 
-Include the version, what could go wrong and how to reproduce it safely with sample data. Leave out bot tokens, webhook URLs, server and member IDs, private messages, logs and guild.json. Never include a real password or key, even in a private report.
+Tell us which version you used, who could be affected and how to reproduce the problem with sample data. Leave out a bot token, webhook URL or private message. Never include passwords or keys. If a key has already leaked, revoke or rotate it first.
 
-If you exposed a credential, revoke or rotate it first. If you’re unsure whether a problem is security related, use the private form.
-
-For ordinary bugs, use [Issues](https://github.com/zxisak/White-Label-Discord-Bot/issues/new/choose). For questions and ideas, use [Discussions](https://github.com/zxisak/White-Label-Discord-Bot/discussions).
+For other bugs, [open an issue](https://github.com/zxisak/White-Label-Discord-Bot/issues/new/choose). For questions and ideas, [start a discussion](https://github.com/zxisak/White-Label-Discord-Bot/discussions).
